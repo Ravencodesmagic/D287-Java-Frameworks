@@ -1,10 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
 <head>
   <meta charset="UTF-8">
-  <title>$Title$</title>
+  <title>About Starlight Custom PC Shop</title>
+  <link rel="stylesheet" th:href="@{/css/bootstrap.css}">
 </head>
 <body>
-$END$
+<div class="container">
+  <h1>About</h1>
+
+  <p>
+    Starlight Custom PC Shop builds and sells custom computers for gaming,
+    streaming, creative work, school, and professional use. Each computer is
+    assembled from quality parts such as graphics cards, motherboards,
+    memory kits, power supplies, and cooling systems. The shop uses this
+    inventory system to track computer parts and completed PC builds.
+  </p>
+
+  <a th:href="@{/mainscreen}" class="btn btn-primary">Back to Main Screen</a>
+</div>
 </body>
 </html>
