@@ -47,13 +47,17 @@
             <th>Price</th>
             <th>Inventory</th>
             <th>Action</th>
+            <th>Minimum Inventory</th>
+            <th>Maximum Inventory</th>
         </tr>
         </thead>
         <tbody>
         <tr th:each="tempPart : ${parts}">
-            <td th:text="${tempPart.name}">1</td>
-            <td th:text="${tempPart.price}">1</td>
-            <td th:text="${tempPart.inv}">1</td>
+            <td th:text="${tempPart.name}">Name</td>
+            <td th:text="${tempPart.price}">Price</td>
+            <td th:text="${tempPart.inv}">Inventory</td>
+            <td th:text="${tempPart.minInv}">Minimum Inventory</td>
+            <td th:text="${tempPart.maxInv}">Maximum Inventory</td>
             <td><a th:href="@{/showPartFormForUpdate(partID=${tempPart.id})}" class="btn btn-primary btn-sm mb-3">Update</a>
                 <a th:href="@{/deletepart(partID=${tempPart.id})}" class="btn btn-primary btn-sm mb-3"
                    onclick="if(!(confirm('Are you sure you want to delete this part?')))return false">Delete</a>
