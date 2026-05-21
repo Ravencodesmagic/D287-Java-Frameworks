@@ -61,6 +61,7 @@ File: src/main/java/com/example/demo/validators/InventoryValidator.java
 Added validation to make sure part inventory stays between the minimum and maximum values.
 
 Requirement H
+File: src/main/java/com/example/demo/domain/Part.java
 Added the inventory validation annotation to the Part class.
 
 Requirement I
