@@ -12,12 +12,11 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
  * Project: demoDarbyFrameworks2-master
  * Package: com.example.demo.domain
  * <p>
- * User: carolyn.sher
- * Date: 6/24/2022
- * Time: 3:44 PM
+ * User: Raven Stover
+ * Date: 5/21/2026
+ * Time: 4:24 PM
  * <p>
  * Created with IntelliJ IDEA
- * To change this template use File | Settings | File Templates.
  */
 class PartTest {
     Part partIn;
@@ -155,5 +154,17 @@ class PartTest {
         partIn.setId(1l);
         partOut.setId(1l);
         assertEquals(partIn.hashCode(),partOut.hashCode());
+    }
+
+    @Test
+    void getMinInv() {
+        partIn.setMinInv(5);
+        assertEquals(5, partIn.getMinInv());
+    }
+
+    @Test
+    void getMaxInv() {
+        partIn.setMaxInv(20);
+        assertEquals(20, partIn.getMaxInv());
     }
 }
