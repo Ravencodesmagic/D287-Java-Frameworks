@@ -28,12 +28,14 @@ public class BootStrapData implements CommandLineRunner {
     @Override
     public void run(String... args) throws Exception {
 
-               if (partRepository.count() == 0 && productRepository.count() == 0) {
+            if (partRepository.count() == 0 && productRepository.count() == 0) {
 
             InhousePart graphicsCard = new InhousePart();
             graphicsCard.setName("Graphics Card");
             graphicsCard.setPrice(399.99);
             graphicsCard.setInv(10);
+            graphicsCard.setMinInv(2);
+            graphicsCard.setMaxInv(20);
             graphicsCard.setPartId(1001);
             partRepository.save(graphicsCard);
 
@@ -41,6 +43,8 @@ public class BootStrapData implements CommandLineRunner {
             motherboard.setName("Motherboard");
             motherboard.setPrice(149.99);
             motherboard.setInv(12);
+            motherboard.setMinInv(2);
+            motherboard.setMaxInv(25);
             motherboard.setPartId(1002);
             partRepository.save(motherboard);
 
@@ -48,6 +52,8 @@ public class BootStrapData implements CommandLineRunner {
             ramKit.setName("RAM Kit");
             ramKit.setPrice(89.99);
             ramKit.setInv(15);
+            ramKit.setMinInv(3);
+            ramKit.setMaxInv(30);
             ramKit.setPartId(1003);
             partRepository.save(ramKit);
 
@@ -55,6 +61,8 @@ public class BootStrapData implements CommandLineRunner {
             powerSupply.setName("Power Supply");
             powerSupply.setPrice(79.99);
             powerSupply.setInv(14);
+            powerSupply.setMinInv(2);
+            powerSupply.setMaxInv(25);
             powerSupply.setCompanyName("VoltSource Components");
             partRepository.save(powerSupply);
 
@@ -62,6 +70,8 @@ public class BootStrapData implements CommandLineRunner {
             cpuCooler.setName("CPU Cooler");
             cpuCooler.setPrice(59.99);
             cpuCooler.setInv(18);
+            cpuCooler.setMinInv(3);
+            cpuCooler.setMaxInv(30);
             cpuCooler.setCompanyName("FrostTech Supply");
             partRepository.save(cpuCooler);
 
